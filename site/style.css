@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 5px;
+    background-color: #f4f4f4;
+}
+
+header, footer {
+    background-color: #4071e3;
+    color: white;
+    padding: 10px 0;
+    margin: 10px 0;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #4071e3;
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+nav ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    background-color: #555;
+    color: white;
+}
+
+
+#carte {
+    background-color: aqua;
+    list-style-type: none;
+    padding: 10px 10px;
+    margin: 10px;
+    min-width: 200px;
+    max-width: 40%;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+#carte:hover{
+    background-color:aquamarine;
+    transform: rotate(1deg);
+}
