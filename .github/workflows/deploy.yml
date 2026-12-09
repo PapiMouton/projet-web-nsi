@@ -1,0 +1,27 @@
+
+name: Deploy website
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    name: Deploy to Debian
+    runs-on: [self-hosted, linux, x64, web-deploy]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Check website
+        run: test -f site/index.html
+
+      - name: Deploy website
+        run: rsync -av --delete site/ /home/charles/docker/nsi/site/
+
