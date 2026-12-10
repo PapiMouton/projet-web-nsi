@@ -1,33 +1,42 @@
 body {
     font-family: Arial, sans-serif;
     margin: 5px;
-    background-color: #f4f4f4;
+    background-color: #F4F4F4;
+    color: #1E293B;
 }
 
 header, footer {
-    background-color: #4071e3;
-    color: white;
+    background-color: #244BA8;
+    color: #FFFFFF;
     padding: 10px 0;
     margin: 10px 0;
     text-align: center;
+    width: 100%;
+    border-radius: 15px;
 }
 
 footer {
-    position: fixed;
     bottom: 0;
-    width: 100%;
+    left: 0;
+    z-index: 10;
 }
 
 nav {
     position: sticky;
-    top: 0;
+    top: 10px;
+    z-index: 10;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    margin: 10px 0;
 }
 
 nav ul {
     list-style-type: none;
     margin: 0;
     padding: 0;
-    background-color: #4071e3;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    text-align: center;
 }
 
 nav ul li {
@@ -36,54 +45,60 @@ nav ul li {
 
 nav ul li a {
     display: block;
-    color: white;
+    color: #1E293B;
     text-align: center;
     padding: 14px 16px;
     text-decoration: none;
+    transition: 0.2s ease;
 }
 
 nav ul li a:hover {
-    background-color: #555;
-    color: white;
+    background-color: #DCE7FF;
+    color: #244BA8;
+    border-radius: 15px;
 }
 
-
-#carte {
-    background-color: aqua;
+.carte {
+    background-color: #FFFFFF;
+    color: #1E293B;
+    box-shadow: 5px 4px #CBD5E1;
     list-style-type: none;
-    padding: 10px 10px;
+    padding: 10px;
     margin: 10px;
-    min-width: 200px;
-    max-width: 40%;
+    width: 45%;
     border-radius: 20px;
     display: inline-block;
+    transition: 0.2s ease;
 }
 
-#carte:hover{
-    background-color:aquamarine;
-    transform: rotate(1deg);
+.carte:hover {
+    background-color: #DCE7FF;
+    transform: translateY(-2px);
+    cursor: pointer;
 }
 
 button {
-    background-color: #4071e3;
-    color: white;
+    background-color: #4071E3;
+    color: #FFFFFF;
     border: none;
     padding: 10px 20px;
     text-align: center;
     text-decoration: none;
     font-size: 16px;
     margin: 4px 2px;
-    cursor: pointer;
-    border-radius: 5px;
-    box-shadow: 5px 4px #999;
+    border-radius: 10px;
+    box-shadow: 5px 4px #CBD5E1;
+    transition: 0.2s ease;
 }
 
 button:hover {
+    background-color: #244BA8;
     transform: translateY(-2px);
+    cursor: pointer;
 }
 
 button:active {
-    background-color: #333;
-    box-shadow: 0 0 black;
-    transform: translateY(5px) translateX(4px);
+    background-color: #244BA8;
+    box-shadow: none;
+    transform: translateY(3px) translateX(2px);
 }
