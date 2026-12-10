@@ -23,4 +23,4 @@ jobs:
         run: test -f site/index.html
 
       - name: Deploy website
-        run: rsync -rltv --delete site/ /home/charles/docker/nsi/site/
+        run: rsync -rlv --omit-dir-times --delete site/ /home/charles/docker/nsi/site/
