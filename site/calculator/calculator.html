@@ -16,8 +16,8 @@
     </header>
     <nav>
         <ul>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="money_convertor/money_convertor.html">Convertisseur de monnaie</a></li>
+            <li><a href="../index.html">Accueil</a></li>
+            <li><a href="../money_convertor/money_convertor.html">Convertisseur de monnaie</a></li>
         </ul>
     </nav>
     <main>
@@ -25,22 +25,26 @@
         <div id="calculatrice">
             <div id="ecran"></div>
             <div id="boutons">
-                <button>7</button>
-                <button>8</button>
-                <button>9</button>
-                <button>/</button>
-                <button>4</button>
-                <button>5</button>
-                <button>6</button>
-                <button>*</button>
-                <button>1</button>
-                <button>2</button>
-                <button>3</button>
-                <button>-</button>
-                <button></button>
-                <button>0</button>
-                <button>.</button>
-                <button>+</button>
+                <button onclick="button('²')">²</button>
+                <button onclick="button('8')">√</button>
+                <button onclick="clearScreen()">C</button>
+                <button onclick="button('/')">/</button>
+                <button onclick="button('7')">7</button>
+                <button onclick="button('8')">8</button>
+                <button onclick="button('9')">9</button>
+                <button onclick="button('*')">*</button>
+                <button onclick="button('4')">4</button>
+                <button onclick="button('5')">5</button>
+                <button onclick="button('6')">6</button>
+                <button onclick="button('-')">-</button>
+                <button onclick="button('1')">1</button>
+                <button onclick="button('2')">2</button>
+                <button onclick="button('3')">3</button>
+                <button onclick="button('+')">+</button>
+                <button onclick="button('0')">0</button>
+                <button onclick="button('.')">.</button>
+                <button onclick="button('%')">%</button>
+                <button onclick="calculate()">=</button>
             </div>
         </div>
     </main>
