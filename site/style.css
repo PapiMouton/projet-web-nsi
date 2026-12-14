@@ -15,16 +15,9 @@ header, footer {
     border-radius: 15px;
 }
 
-footer {
-    bottom: 0;
-    left: 0;
-    z-index: 10;
-}
-
 nav {
     position: sticky;
     top: 10px;
-    z-index: 10;
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
     border-radius: 15px;
     margin: 10px 0;
