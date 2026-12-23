@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="calculator.css">
     <script src="../script.js" defer></script>
     <script src="calculator.js" defer></script>
-    <title>Projet Web</title>
+    <title>Calculatrice</title>
 </head>
 <body onload="init()">
     <header>
@@ -23,10 +23,10 @@
     </nav>
     <main>
         <h2>Bienvenue sur la calculatrice</h2>
-        <section id="calculatrice-section">
-            <div id="calculatrice">
-                <div id="ecran"></div>
-                <div id="boutons">
+        <section id="calculator-section">
+            <div id="calculator">
+                <div id="screen"></div>
+                <div id="buttons">
                     <button onclick="button('√')">√</button>
                     <button onclick="button('²')">²</button>
                     <button onclick="allClear()">AC</button>
@@ -50,7 +50,7 @@
                     <button onclick="button('0')">0</button>
                     <button onclick="button('.')">.</button>
                     <button onclick="button('%')">%</button>
-                    <button onclick="calculate()" id="egal">=</button>
+                    <button onclick="calculate()">=</button>
                 </div>
             </div>
             <div id="instructions">

@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="currency_convertor.css">
     <script src="../script.js" defer></script>
     <script src="currency_convertor.js" defer></script>
-    <title>Projet Web</title>
+    <title>Convertisseur de monnaie</title>
 </head>
 <body onload="init()">
     <header>
@@ -22,47 +22,20 @@
         </ul>
     </nav>
     <main>
-        <h2>Bienvenue sur la calculatrice</h2>
-        <section id="calculatrice-section">
-            <div id="calculatrice">
-                <div id="ecran"></div>
-                <div id="boutons">
-                    <button onclick="button('√')">√</button>
-                    <button onclick="button('²')">²</button>
-                    <button onclick="allClear()">AC</button>
-                    <button onclick="button('/')">&divide</button>
+        <h2>Bienvenue sur le convertisseur de monnaie</h2>
 
-                    <button onclick="button('7')">7</button>
-                    <button onclick="button('8')">8</button>
-                    <button onclick="button('9')">9</button>
-                    <button onclick="button('*')">&times</button>
+        <input type="number" id="amount" placeholder="Montant à convertir">
+        <select id="FromCurrency">
+            <!-- Monnaie de départ -->
+        </select>
 
-                    <button onclick="button('4')">4</button>
-                    <button onclick="button('5')">5</button>
-                    <button onclick="button('6')">6</button>
-                    <button onclick="button('-')">-</button>
+        <select id="ToCurrency">
+            <!-- Monnaie d'arrivée -->
+        </select>
 
-                    <button onclick="button('1')">1</button>
-                    <button onclick="button('2')">2</button>
-                    <button onclick="button('3')">3</button>
-                    <button onclick="button('+')">+</button>
-
-                    <button onclick="button('0')">0</button>
-                    <button onclick="button('.')">.</button>
-                    <button onclick="button('%')">%</button>
-                    <button onclick="calculate()" id="egal">=</button>
-                </div>
-            </div>
-            <div id="instructions">
-                <h3>Instructions pour utiliser la calculatrice :</h3>
-                <ul>
-                    <li>Utilisez les touches pour effectuer des opérations mathématiques.</li>
-                    <li>Appuyez sur "AC" pour effacer tous les calculs.</li>
-                    <li>Appuyez sur "=" pour obtenir le résultat du calcul.</li>
-                    <li>Appuyer sur "√" vous donnera la racine carrée du nombre affiché.</li>
-                </ul>
-            </div>
-        </section>
+        <div id="result">
+            <!-- Résultat -->
+        </div>
     </main>
     <footer>
         <p>&copy; 2026 NSI Charles</p>

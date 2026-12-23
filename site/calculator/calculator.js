@@ -1,5 +1,5 @@
 // Variables
-const ecran = document.getElementById('ecran');
+const screen = document.getElementById('screen');
 let calcul = '';
 
 // Fonctions
@@ -10,13 +10,13 @@ function arrondir(nombre) {
 
 // Fonction qui met à jour l'écran et la variable calcul
 function screenUpdate(value) {
-    ecran.innerText += value;
+    screen.innerText += value;
     calcul += value;
 }
 
 // Fonction qui supprime le contenu de l'écran et réinitialise la variable calcul
 function allClear() {
-    ecran.innerText = '';
+    screen.innerText = '';
     calcul = '';
 }
 
@@ -30,32 +30,32 @@ function button(value) {
 
     if (value === '√') {
         if (calcul === '') {
-            ecran.innerText = 'Erreur';
+            screen.innerText = 'Erreur';
             errorAnimation();
             calcul = '';
         }
         else {
             let nombre = getResult();
             if (nombre < 0 || !Number.isFinite(nombre)) {
-                ecran.innerText = 'Erreur';
+                screen.innerText = 'Erreur';
                 errorAnimation();
                 calcul = '';
             }
             else {
                 let resultat = arrondir(Math.sqrt(nombre));
-                ecran.innerText = resultat;
+                screen.innerText = resultat;
                 calcul = String(resultat);
             }
         }
     }
 
     else if (value === '²') {
-        ecran.innerText += '²';
+        screen.innerText += '²';
         calcul += '**2';
     }
 
     else if (value === '%') {
-        ecran.innerText += '%';
+        screen.innerText += '%';
         calcul += '/100';
     }
 
@@ -69,13 +69,13 @@ function calculate() {
     try {
         let resultat = getResult();
         if (!Number.isFinite(resultat)) {
-            ecran.innerText = 'Erreur';
+            screen.innerText = 'Erreur';
             errorAnimation();
             calcul = '';
         }
         else {
             resultat = arrondir(resultat);
-            ecran.innerText = resultat;
+            screen.innerText = resultat;
             calcul = String(resultat);
             if (calcul === '0') {
                 calcul = '';
@@ -89,7 +89,7 @@ function calculate() {
         }
     }
     catch {
-        ecran.innerText = 'Erreur';
+        screen.innerText = 'Erreur';
         errorAnimation();
         calcul = '';
     }
@@ -97,7 +97,7 @@ function calculate() {
 
 // Fonction qui affiche une animation d'erreur sur l'écran
 function errorAnimation() {
-    let screen = document.getElementById('ecran');
+    let screen = document.getElementById('screen');
 
     screen.style.backgroundColor = 'rgb(255 0 0 / 25%)';
     setTimeout(() => {

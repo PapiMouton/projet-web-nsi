@@ -1,11 +1,11 @@
-#calculatrice-section {
+#calculator-section {
     display: flex;
     justify-content: space-evenly;
     align-items: flex-start;
     flex-wrap: wrap;
 }
 
-#calculatrice {
+#calculator {
     border: 1px solid #CBD5E1;
     border-radius: 2em;
     padding: 1.5em;
@@ -14,7 +14,7 @@
     background-color: #DCE7FF;
 }
 
-#ecran {
+#screen {
     font-family: 'Courier New', Courier, monospace;
     font-size: 2em;
     text-align: right;
@@ -28,7 +28,7 @@
     box-shadow: inset 2px 2px #CBD5E1;
 }
 
-#boutons {
+#buttons {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 0.5em;
