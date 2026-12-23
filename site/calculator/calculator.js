@@ -31,12 +31,14 @@ function button(value) {
     if (value === '√') {
         if (calcul === '') {
             ecran.innerText = 'Erreur';
+            errorAnimation();
             calcul = '';
         }
         else {
             let nombre = getResult();
             if (nombre < 0 || !Number.isFinite(nombre)) {
                 ecran.innerText = 'Erreur';
+                errorAnimation();
                 calcul = '';
             }
             else {
@@ -68,6 +70,7 @@ function calculate() {
         let resultat = getResult();
         if (!Number.isFinite(resultat)) {
             ecran.innerText = 'Erreur';
+            errorAnimation();
             calcul = '';
         }
         else {
@@ -87,6 +90,17 @@ function calculate() {
     }
     catch {
         ecran.innerText = 'Erreur';
+        errorAnimation();
         calcul = '';
     }
+}
+
+// Fonction qui affiche une animation d'erreur sur l'écran
+function errorAnimation() {
+    let screen = document.getElementById('ecran');
+
+    screen.style.backgroundColor = 'rgb(255 0 0 / 25%)';
+    setTimeout(() => {
+        screen.style.backgroundColor = '';
+    }, 250);
 }
