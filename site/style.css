@@ -9,11 +9,11 @@ html {
 header, footer {
     background-color: #244BA8;
     color: #FFFFFF;
-    padding: 10px 0;
-    margin: 10px 0;
+    padding: 1em 0;
+    margin: 1em 0;
     text-align: center;
     width: 100%;
-    border-radius: 15px;
+    border-radius: 1em;
 }
 
 h1 {
@@ -23,9 +23,9 @@ h1 {
 nav {
     position: sticky;
     top: 10px;
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 0.5em 1em rgba(0, 0, 0, 0.3);
     border-radius: 1em;
-    margin: 10px 0;
+    margin: 1em 0;
 }
 
 nav ul {
@@ -45,7 +45,7 @@ nav ul li a {
     display: block;
     color: #1E293B;
     text-align: center;
-    padding: 14px 16px;
+    padding: 1em 1em;
     text-decoration: none;
     transition: 0.2s ease;
 }
@@ -61,8 +61,8 @@ nav ul li a:hover {
     color: #1E293B;
     box-shadow: 5px 4px #CBD5E1;
     list-style-type: none;
-    padding: 10px;
-    margin: 10px;
+    padding: 1em;
+    margin: 1em;
     width: 45%;
     border-radius: 20px;
     display: inline-block;
@@ -79,7 +79,7 @@ button {
     background-color: #4071E3;
     color: #FFFFFF;
     border: none;
-    padding: 10px 20px;
+    padding: 0.5em 1em;
     text-align: center;
     text-decoration: none;
     font-size: 16px;

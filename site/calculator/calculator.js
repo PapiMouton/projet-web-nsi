@@ -80,7 +80,7 @@ function calculate() {
             if (calcul === '0') {
                 calcul = '';
             }
-            else if (calcul ==='67') {
+            else if (calcul ==='6767') {
                 document.body.style.backgroundImage = "url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnLPE799qAj8M4VXL4WjXBaCcMwGNaZMBdKpJxHw8JOA&s=10')";
                 setTimeout(() => {
                     document.body.style.backgroundImage = 'none';
