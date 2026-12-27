@@ -24,18 +24,24 @@
     <main>
         <h2>Bienvenue sur le convertisseur de monnaie</h2>
 
-        <input type="number" id="amount" placeholder="Montant à convertir">
-        <select id="FromCurrency">
-            <!-- Monnaie de départ -->
-        </select>
+        <section id="currency-container">
+            <div id="from">
+                <input type="number" id="amount" placeholder="Montant à convertir">
+                <select id="FromCurrency">
+                    <option disabled selected>-- Choisir une monnaie --</option>
+                </select>
+            </div>
+            <div id="to">
+                <input type="number" id="result" placeholder="Montant convertit">
+                <select id="ToCurrency">
+                    <option disabled selected>-- Choisir une monnaie --</option>
+                </select>
+            </div>
+            <button>Rverse</button>
+        </section>
 
-        <select id="ToCurrency">
-            <!-- Monnaie d'arrivée -->
-        </select>
-
-        <div id="result">
-            <!-- Résultat -->
-        </div>
+        <br><br><br>
+        <button onclick="display()">Envoie la donnee je pense </button>
     </main>
     <footer>
         <p>&copy; 2026 NSI Charles</p>

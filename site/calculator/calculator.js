@@ -44,6 +44,7 @@ function button(value) {
             else {
                 let resultat = arrondir(Math.sqrt(nombre));
                 screen.innerText = resultat;
+                result();
                 calcul = String(resultat);
             }
         }
@@ -76,6 +77,7 @@ function calculate() {
         else {
             resultat = arrondir(resultat);
             screen.innerText = resultat;
+            result();
             calcul = String(resultat);
             if (calcul === '0') {
                 calcul = '';
@@ -100,6 +102,16 @@ function errorAnimation() {
     let screen = document.getElementById('screen');
 
     screen.style.backgroundColor = 'rgb(255 0 0 / 25%)';
+    setTimeout(() => {
+        screen.style.backgroundColor = '';
+    }, 250);
+}
+
+// Fonction qui affiche une animation de succès sur l'écran
+function result() {
+    let screen = document.getElementById('screen');
+
+    screen.style.backgroundColor = 'rgb(0 255 0 / 25%)';
     setTimeout(() => {
         screen.style.backgroundColor = '';
     }, 250);

@@ -47,7 +47,7 @@ nav ul li a {
     text-align: center;
     padding: 1em 1em;
     text-decoration: none;
-    transition: 0.2s ease;
+    transition: 250ms ease;
 }
 
 nav ul li a:hover {
@@ -56,22 +56,30 @@ nav ul li a:hover {
     border-radius: 15px;
 }
 
-.card {
-    background-color: #FFFFFF;
-    color: #1E293B;
-    box-shadow: 5px 4px #CBD5E1;
-    list-style-type: none;
-    padding: 1em;
-    margin: 1em;
-    width: 45%;
-    border-radius: 20px;
-    display: inline-block;
-    transition: 0.2s ease;
+#cards-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
 }
 
-.carte:hover {
+.card {
+    background-color: #FFFFFF;
+    text-decoration: none;
+    color: #1E293B;
+    box-shadow: 2px 4px 12px rgba(0,0,0,0.08);
+    padding: 1em;
+    margin: 1em;
+    max-width: 600px;
+    border-radius: 1em;
+    display: inline-block;
+    transition: 250ms ease;
+}
+
+.card:hover {
     background-color: #DCE7FF;
-    transform: translateY(-2px);
+    box-shadow: 2px 4px 16px rgba(0,0,0,0.16);
+    transform: translateY(-4px);
     cursor: pointer;
 }
 
@@ -86,7 +94,7 @@ button {
     margin: 4px 2px;
     border-radius: 10px;
     box-shadow: 5px 4px #CBD5E1;
-    transition: 0.2s ease;
+    transition: 250ms ease;
 }
 
 button:hover {

@@ -1,0 +1,9 @@
+#currency-container {
+    padding: 3em;
+    margin: 1em auto;
+    background-color: white;
+    text-align: center;
+    border: solid 2px #2323FF;
+    border-radius: 2em;
+    max-width: fit-content;
+}
