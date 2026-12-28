@@ -22,23 +22,36 @@ async function display() {
 
 display();
 
-async function getData(base,quotes) {
-
-    const path = '/v2/rates';
-
-    const parameters = '?base=' + base + '&quotes=' + quotes.join(",");
-    
-    const url = 'https://api.frankfurter.dev' + path + parameters;
-
+async function getData(base,quote) {
+    const url = 'https://api.frankfurter.dev/v2/rate/' + base + '/' + quote;
     try {
         const response = await fetch(url);
         if (!response.ok) {
         throw new Error(`Response status: ${response.status}`);
         }
-
         const result = await response.json();
-        console.log(result);
+        return result;
     } catch (error) {
         console.error(error.message);
     }
 }
+
+async function convert() {
+
+    let amount = document.getElementById("amount").value;
+    let base = document.getElementById("FromCurrency").value;
+    let quote = document.getElementById("ToCurrency").value;
+
+    let data = await getData(base,quote)
+    let rate = data.rate
+    let result = amount * rate
+
+    document.getElementById("result").value = result
+
+}
+
+document.getElementById("amount").addEventListener("input", convert);
+
+document.getElementById("currencyFrom").addEventListener("change", convert);
+
+document.getElementById("currencyTo").addEventListener("change", convert);
