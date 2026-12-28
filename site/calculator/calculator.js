@@ -101,7 +101,7 @@ function calculate() {
 function errorAnimation() {
     let screen = document.getElementById('screen');
 
-    screen.style.backgroundColor = 'rgb(255 0 0 / 25%)';
+    screen.style.backgroundColor = '#FEE2E280';
     setTimeout(() => {
         screen.style.backgroundColor = '';
     }, 250);
@@ -111,7 +111,7 @@ function errorAnimation() {
 function result() {
     let screen = document.getElementById('screen');
 
-    screen.style.backgroundColor = 'rgb(0 255 0 / 25%)';
+    screen.style.backgroundColor = '#DCFCE780';
     setTimeout(() => {
         screen.style.backgroundColor = '';
     }, 250);

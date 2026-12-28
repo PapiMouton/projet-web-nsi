@@ -70,7 +70,7 @@ nav ul li a:hover {
     box-shadow: 2px 4px 12px rgba(0,0,0,0.08);
     padding: 1em;
     margin: 1em;
-    max-width: 600px;
+    min-width: fit-content;
     border-radius: 1em;
     display: inline-block;
     transition: 250ms ease;

@@ -1,9 +1,40 @@
 #currency-container {
-    padding: 3em;
-    margin: 1em auto;
+    padding: 2em;
+    margin: 3em auto;
     background-color: white;
     text-align: center;
-    border: solid 2px #2323FF;
     border-radius: 2em;
     max-width: fit-content;
+    box-shadow: 1em 1em 3em #2323ff80;
+}
+
+#currencies {
+    display: flex block;
+    gap: 1em;
+    margin: 1em;
+}
+
+#from, #to {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 250px;
+    border: solid 0.5px #2323ff;
+    border-radius: 1em;
+    box-shadow: #2323ff80;
+}
+
+#amount, #FromCurrency, #result, #ToCurrency {
+    border: none;
+    margin: 1em;
+}
+
+#reverse {
+    margin: 1em;
+}
+
+#currency-sentence {
+    margin: 1em;
+    font-weight: bolder;
+    font-size: large;
 }

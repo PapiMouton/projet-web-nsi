@@ -11,37 +11,38 @@
 </head>
 <body onload="init()">
     <header>
-        <h1>Bienvenue</h1>
+        <h1>Convertisseur de devises</h1>
         <p id="date"></p>
     </header>
     <nav>
         <ul>
             <li><a href="../index.html">Accueil</a></li>
             <li><a href="../calculator/calculator.html">Calculatrice</a></li>
-            <li><a href="../currency_convertor/currency_convertor.html">Convertisseur de monnaie</a></li>
+            <li><a href="../currency_convertor/currency_convertor.html">Convertisseur de devises</a></li>
         </ul>
     </nav>
     <main>
-        <h2>Bienvenue sur le convertisseur de monnaie</h2>
+        <h2>Bienvenue sur le convertisseur de devises</h2>
+        <p>Le convertisseur prend en charge près de 200 devises et actifs, incluant les monnaies traditionnelles, les cryptomonnaies ainsi que les métaux précieux comme l'or et l'argent.</p>
 
         <section id="currency-container">
-            <div id="from">
-                <input type="number" id="amount" placeholder="Montant à convertir">
-                <select id="FromCurrency">
-                    <option disabled selected>-- Choisir une devise --</option>
-                </select>
+            <div id="currencies">
+                <div id="from">
+                    <input type="number" id="amount" placeholder="Montant à convertir">
+                    <select id="FromCurrency">
+                        <option disabled selected>-- Devise de départ --</option>
+                    </select>
+                </div>
+                <div id="to">
+                    <input type="number" id="result" placeholder="Montant converti" readonly>
+                    <select id="ToCurrency">
+                        <option disabled selected>-- Devise d'arrivée --</option>
+                    </select>
+                </div>
             </div>
-            <div id="to">
-                <input type="number" id="result" placeholder="Montant convertit">
-                <select id="ToCurrency">
-                    <option disabled selected>-- Choisir une devise --</option>
-                </select>
-            </div>
-            <button>Reverse</button>
+            <button id="reverse">⇄</button>
         </section>
-
-        <br><br><br>
-        <button onclick="convert()">Envoie la donnee je pense </button>
+        <p id="currency-sentence">SAlut</p>
     </main>
     <footer>
         <p>&copy; 2026 NSI Charles</p>

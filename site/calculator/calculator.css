@@ -26,6 +26,7 @@
     border: 1px solid #CBD5E1;
     border-radius: 1em;
     box-shadow: inset 2px 2px #CBD5E1;
+    transition: 200ms ease; 
 }
 
 #buttons {

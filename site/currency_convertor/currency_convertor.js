@@ -22,7 +22,7 @@ async function display() {
 
 display();
 
-async function getData(base,quote) {
+async function getRate(base,quote) {
     const url = 'https://api.frankfurter.dev/v2/rate/' + base + '/' + quote;
     try {
         const response = await fetch(url);
@@ -37,21 +37,76 @@ async function getData(base,quote) {
 }
 
 async function convert() {
-
     let amount = document.getElementById("amount").value;
     let base = document.getElementById("FromCurrency").value;
     let quote = document.getElementById("ToCurrency").value;
 
-    let data = await getData(base,quote)
+    let data = await getRate(base,quote)
     let rate = data.rate
     let result = amount * rate
 
     document.getElementById("result").value = result
 
+    sentence()
+
+    let neon = document.getElementById('currency-container');
+
+    neon.style.boxShadow = '10px 10px 20px #16A34A80';
+    setTimeout(() => {
+        neon.style.boxShadow = '10px 10px 20px #2323ff80';
+    }, 250);
+}
+
+function reverseCurrencies() {
+    const from = document.getElementById("FromCurrency");
+    const to = document.getElementById("ToCurrency");
+    const temp = from.value;
+    from.value = to.value;
+    to.value = temp;
+    convert();
 }
 
 document.getElementById("amount").addEventListener("input", convert);
+document.getElementById("FromCurrency").addEventListener("change", convert);
+document.getElementById("ToCurrency").addEventListener("change", convert);
+document.getElementById("reverse").addEventListener("click", reverseCurrencies);
 
-document.getElementById("currencyFrom").addEventListener("change", convert);
+async function getDetails(currency) {
+    const url = 'https://api.frankfurter.dev/v2/currency/' + currency;
+    try {
+        const response = await fetch(url);
+        if (!response.ok) {
+        throw new Error(`Response status: ${response.status}`);
+        }
+        const result = await response.json();
+        return result;
+    } catch (error) {
+        console.error(error.message);
+    }
+}
 
-document.getElementById("currencyTo").addEventListener("change", convert);
+async function sentence() {
+    let amount = document.getElementById("amount").value;
+    let base = document.getElementById("FromCurrency").value;
+    let quote = document.getElementById("ToCurrency").value;
+
+    let data = await getRate(base,quote)
+
+    let baseDetails = await getDetails(base);
+    let quoteDetails = await getDetails(quote);
+    let rate =  await data.rate
+    let result = amount * rate
+
+    const sentence = document.getElementById("currency-sentence");
+
+    sentence.innerText = amount +
+        (baseDetails.symbol !== null ? baseDetails.symbol : "") +
+        " (" + baseDetails.name + ") égal " +
+        result +
+        (quoteDetails.symbol !== null ? quoteDetails.symbol : "") +
+        " (" + quoteDetails.name + ") aujourd'hui à " + time();
+}
+
+function time() {
+    return new Date().toLocaleTimeString()
+}
