@@ -48,6 +48,7 @@ async function convert() {
     document.getElementById("result").value = result
 
     sentence()
+    tableDetails()
 
     let neon = document.getElementById('currency-container');
 
@@ -89,13 +90,11 @@ async function sentence() {
     let amount = document.getElementById("amount").value;
     let base = document.getElementById("FromCurrency").value;
     let quote = document.getElementById("ToCurrency").value;
+    let result = document.getElementById("result").value
 
-    let data = await getRate(base,quote)
 
     let baseDetails = await getDetails(base);
     let quoteDetails = await getDetails(quote);
-    let rate =  await data.rate
-    let result = amount * rate
 
     const sentence = document.getElementById("currency-sentence");
 
@@ -109,4 +108,44 @@ async function sentence() {
 
 function time() {
     return new Date().toLocaleTimeString()
+}
+
+
+async function tableDetails() {
+    let base = document.getElementById("FromCurrency").value;
+    let quote = document.getElementById("ToCurrency").value;
+    const tbody = document.getElementById("currency-table-body");
+
+    tbody.innerHTML = "";
+
+
+    let baseDetails = await getDetails(base);
+    let quoteDetails = await getDetails(quote);
+
+    let baseRow = document.createElement("tr");
+
+    baseRow.innerHTML = `
+            <td>${baseDetails.iso_code}</td>
+            <td>${baseDetails.name}</td>
+            <td>${baseDetails.symbol !== null ? baseDetails.symbol : "Non disponible"}</td>
+            <td>${baseDetails.type}</td>
+            <td>${baseDetails.start_date}</td>
+        `;
+
+
+    tbody.appendChild(baseRow);
+
+    let quoteRow = document.createElement("tr");
+
+    quoteRow.innerHTML = `
+            <td>${quoteDetails.iso_code}</td>
+            <td>${quoteDetails.name}</td>
+            <td>${quoteDetails.symbol !== null ? quoteDetails.symbol : "Non disponible"}</td>
+            <td>${quoteDetails.type}</td>
+            <td>${quoteDetails.start_date}</td>
+        `;
+
+
+    tbody.appendChild(quoteRow);
+    
 }

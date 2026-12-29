@@ -9,7 +9,10 @@
 }
 
 #currencies {
-    display: flex block;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
     gap: 1em;
     margin: 1em;
 }
@@ -17,9 +20,9 @@
 #from, #to {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 1em;
     width: 250px;
-    border: solid 0.5px #2323ff;
+    border: solid 2px #F0F0F0;
     border-radius: 1em;
     box-shadow: #2323ff80;
 }
@@ -37,4 +40,47 @@
     margin: 1em;
     font-weight: bolder;
     font-size: large;
+}
+
+#currency-details h2 {
+    text-align: center;
+}
+
+#currency-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 2em auto;
+    justify-content: space-around;
+}
+
+#currency-table {
+    flex: 1;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 1em;
+    overflow: hidden;
+}
+
+#currency-table thead {
+    background-color: #4071E3;
+    color: white;
+}
+
+#currency-table th, #currency-table td {
+    padding: 1em;
+    text-align: left;
+}
+
+#currency-table td {
+    border-bottom: 1px solid #dddddd;
+}
+
+#currency-table tbody tr:hover {
+    background-color: #dce7ff;
+}
+
+#coin {
+    width: 180px;
+    height: auto;
 }
