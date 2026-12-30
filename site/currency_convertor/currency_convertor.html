@@ -23,12 +23,15 @@
     </nav>
     <main>
         <h2>Bienvenue sur le convertisseur de devises</h2>
-        <p>Le convertisseur prend en charge près de 200 devises et actifs, incluant les monnaies traditionnelles, les cryptomonnaies ainsi que les métaux précieux comme l'or et l'argent.</p>
-
+        <p>
+            Le convertisseur prend en charge près de 200 devises et actifs, 
+            incluant les monnaies traditionnelles, les cryptomonnaies 
+            ainsi que les métaux précieux comme l'or et l'argent.
+        </p>
         <section id="currency-container">
             <div id="currencies">
                 <div id="from">
-                    <input type="number" id="amount" placeholder="Montant à convertir">
+                    <input type="number" id="amount" placeholder="Montant à convertir" min="0">
                     <select id="FromCurrency">
                         <option disabled selected>-- Devise de départ --</option>
                     </select>
@@ -43,10 +46,8 @@
             <button id="reverse">⇄</button>
         </section>
         <p id="currency-sentence"></p>
-
         <section id="currency-details">
             <h2>Informations sur les devises</h2>
-
             <div id="currency-content">
                 <table id="currency-table">
                     <thead>
@@ -60,7 +61,6 @@
                     </thead>
                     <tbody id="currency-table-body"></tbody>
                 </table>
-
                 <img src="coin.gif" alt="Pièce" id="coin">
             </div>
         </section>
