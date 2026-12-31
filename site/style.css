@@ -59,8 +59,10 @@ nav ul li a:hover {
 #cards-container {
     display: flex;
     justify-content: space-around;
-    align-items: flex-start;
+    align-items: stretch;
     flex-wrap: wrap;
+    width: 100%;
+    margin: 2em auto;
 }
 
 .card {
@@ -70,10 +72,11 @@ nav ul li a:hover {
     box-shadow: 2px 4px 12px rgba(0,0,0,0.08);
     padding: 1em;
     margin: 1em;
-    min-width: fit-content;
     border-radius: 1em;
-    display: inline-block;
     transition: 250ms ease;
+    max-width: 450px;
+    min-width: 250px;
+    flex: 1 1 300px;
 }
 
 .card:hover {
@@ -107,4 +110,8 @@ button:active {
     background-color: #244BA8;
     box-shadow: none;
     transform: translateY(3px) translateX(2px);
+}
+
+#credits { 
+    color: #FFFFFF;
 }
