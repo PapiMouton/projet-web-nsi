@@ -1,4 +1,4 @@
-html {
+body {
     font-family: Arial, sans-serif;
     margin: 5px;
     background-color: #F4F4F4;
@@ -14,6 +14,35 @@ header, footer {
     text-align: center;
     width: 100%;
     border-radius: 1em;
+}
+
+#theme-button {
+    color: #FFFFFF;
+    display: inline-block;
+    padding: 1.5em;
+    cursor: pointer;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+#theme-button span {
+    display: inline-block;
+    opacity: 0;
+    max-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    vertical-align: middle;
+    transform: translateX(-5px);
+    transition: opacity 300ms ease, 
+                max-width 400ms ease,
+                transform 300ms ease;
+}            
+
+#theme-button:hover span {
+    opacity: 1;
+    max-width: 100px;
+    transform: translateX(0);
 }
 
 h1 {
@@ -93,9 +122,8 @@ button {
     padding: 0.5em 1em;
     text-align: center;
     text-decoration: none;
-    font-size: 16px;
     margin: 4px 2px;
-    border-radius: 10px;
+    border-radius: 0.8em;
     box-shadow: 5px 4px #CBD5E1;
     transition: 250ms ease;
 }
@@ -114,4 +142,88 @@ button:active {
 
 #credits { 
     color: #FFFFFF;
+}
+
+
+
+
+
+
+
+/* MODE SOMBRE */
+
+.dark-mode {
+    background-color: #111827;
+    color: #F1F5F9;
+}
+
+/* HEADER ET FOOTER */
+
+.dark-mode header,.dark-mode footer {
+    background-color: #1E293B;
+    color: #FFFFFF;
+}
+
+/* NAVIGATION */
+
+.dark-mode nav ul {
+    background-color: #1E293B;
+}
+
+.dark-mode nav ul li a {
+    color: #F1F5F9;
+    transition: 0.2s ease;
+}
+
+.dark-mode nav ul li a:hover {
+    background-color: #263B68;
+    color: #A5BFFF;
+}
+
+/* CARTES */
+
+.dark-mode .card {
+    background-color: #1E293B;
+    color: #F1F5F9;
+    border: 1px solid #334155;
+    box-shadow: 2px 4px 12px #080D18;
+    transition: 0.2s ease;
+}
+
+.dark-mode .card:hover {
+    background-color: #263B68;
+    box-shadow: 2px 4px 16px #080D18;
+}
+
+/* BOUTONS */
+
+.dark-mode button {
+    background-color: #4071E3;
+    color: #FFFFFF;
+    box-shadow: 5px 4px #080D18;
+    transition: 0.2s ease;
+}
+
+.dark-mode button:hover {
+    background-color: #75A0FF;
+    color: #111827;
+}
+
+.dark-mode button:active {
+    background-color: #244BA8;
+    color: #FFFFFF;
+    box-shadow: none;
+}
+
+/* TEXTES SECONDAIRES */
+
+.dark-mode p,
+.dark-mode small {
+    color: #94A3B8;
+}
+
+/* CRÉDITS */
+
+.dark-mode #credits {
+    color: #F1F5F9;
 }
